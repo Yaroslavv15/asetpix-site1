@@ -1,0 +1,10 @@
+{
+  "name": "{name}",
+  "phone": "{phone}",
+  "city": "{city}",
+  "fbclid": "{fbclid}",
+  "fbp": "{fbp}",
+  "fbc": "{fbc}",
+  "lead_id": "{lead_id}",
+  "page": "{page}"
+}

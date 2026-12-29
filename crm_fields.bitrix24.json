@@ -1,0 +1,9 @@
+{
+  "fields": {
+    "TITLE": "Курс AI-режиссёра: {name}",
+    "NAME": "{name}",
+    "PHONE": [{ "VALUE": "{phone}", "VALUE_TYPE": "WORK" }],
+    "ADDRESS_CITY": "{city}",
+    "COMMENTS": "fbclid: {fbclid} | fbp: {fbp} | fbc: {fbc} | заявка: {lead_id}"
+  }
+}
