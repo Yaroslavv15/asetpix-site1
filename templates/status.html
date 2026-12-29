@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Проверка заявок Aset Pix</title>
+<style>
+body{margin:0;background:#f4ece2;color:#1f130b;font:17px/1.55 system-ui,sans-serif}main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+h1{font-size:2rem;line-height:1.1;margin:0 0 8px}p{margin:0 0 20px;color:#5a4637}ul{list-style:none;margin:0 0 28px;padding:0}
+li{display:grid;grid-template-columns:112px 1fr;gap:16px;padding:16px 0;border-top:1px solid #dccbb9}b{display:block}
+.ok{color:#2c6b35;font-weight:600}.no{color:#b03a06;font-weight:600}.opt{color:#6b5a4c;font-weight:600}small{color:#5a4637;font-size:.95rem}
+code{background:#fff8f0;padding:1px 6px;border-radius:5px;font-size:.92em}
+button{font:600 1rem system-ui;color:#fff;background:#b54806;border:0;border-radius:10px;padding:14px 22px;cursor:pointer}button:hover{background:#9a3c03}button:disabled{opacity:.6}
+button:focus-visible{outline:3px solid #1f130b;outline-offset:3px}#out{margin-top:20px;white-space:pre-line;font-weight:500}
+</style></head><body><main>
+<h1>Что уже подключено</h1>
+<p>Значения вписываются в файл <code>.env</code> рядом с <code>app.py</code>. После правки остановите сервер (Ctrl+C) и запустите снова. Сами ключи здесь не показываются. <a href="/">Открыть сайт</a></p>
+{% macro row(key, title, hint, need=True) %}<li><span class="{{ 'ok' if have[key] else ('no' if need else 'opt') }}">{{ 'Есть' if have[key] else ('Пусто' if need else 'Не задано') }}</span><div><b>{{ title }}</b><small><code>{{ key }}</code> {{ hint }}</small></div></li>{% endmacro %}
+<ul>
+{{ row('WHATSAPP_NUMBER', 'Номер WhatsApp', 'сейчас ' + whatsapp if whatsapp else 'впишите только цифры с кодом страны') }}
+{{ row('META_PIXEL_ID', 'Номер пикселя', 'сейчас ' + pixel if pixel else 'только цифры, пока пусто, пиксель выключен') }}
+{{ row('META_ACCESS_TOKEN', 'Токен Meta', 'Events Manager, Настройки, Conversions API') }}
+{{ row('META_TEST_CODE', 'Тестовый код Meta', 'нужен только для проверки, перед запуском рекламы сотрите', False) }}
+{{ row('CRM_URL', 'Адрес CRM', 'куда создавать заявку') }}
+{{ row('CRM_TYPE', 'Вид CRM', 'bitrix24 для Битрикс24, для другой CRM оставьте пустым', False) }}
+{{ row('CRM_API_KEY', 'Ключ CRM', 'не нужен, если ключ уже внутри адреса', False) }}
+{{ row('SITE_URL', 'Адрес сайта', 'нужен, только если сайт стоит отдельно от этого сервера', False) }}
+</ul>
+<button type="button">Отправить тестовую заявку</button><div id="out" role="status"></div>
+<script>
+const words={crm:{off:'CRM: адрес не вписан, ничего не отправлено',sent:'CRM: приняла, проверьте карточку «Тест Сайта»',failed:'CRM: не приняла, причина в окне сервера'},
+meta:{off:'Meta: нет номера пикселя или токена',sent:'Meta: приняла, смотрите «Тестирование событий»',failed:'Meta: не приняла, причина в окне сервера','no-test-code':'Meta: впишите META_TEST_CODE, без него тест не отправляется, чтобы не испортить статистику'}};
+const b=document.querySelector('button'),o=document.getElementById('out');
+b.onclick=async()=>{b.disabled=true;o.textContent='Отправляю…';try{const r=await(await fetch('/test',{method:'POST'})).json();o.textContent=words.crm[r.crm]+'\n'+words.meta[r.meta]}catch{o.textContent='Сервер не ответил. Он запущен?'}b.disabled=false};
+</script></main></body></html>
