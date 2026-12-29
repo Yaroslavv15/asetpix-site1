@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ru" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aset Pix: курс AI-режиссёра онлайн и в Астане</title>
+<meta name="description" content="Обучение AI-кино с преподавателем: онлайн из любого города или офлайн в центре Aset Pix в Астане. Первый ролик к 3-му уроку, платные нейросети включены в стоимость.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aset Pix: курс AI-режиссёра">
+<meta property="og:description" content="Обучение AI-кино с преподавателем, онлайн или в Астане. Первый ролик к 3-му уроку.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#f4ece2">
+<!-- <link rel="canonical" href="https://asetpix.kz/landing/"> : once the landing's final address is known -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..700&family=Sofia+Sans+Extra+Condensed:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+/* until the heavy face arrives: Arial Bold narrowed to its width, so the lines do not jump */
+@font-face { font-family: "Heavy Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"), local("Roboto-Bold"); font-weight: 900; size-adjust: 66%; }
+:root {
+  --p-bg: #f4ece2; --p-surface: #fbf6ef; --p-ink: #1f130b; --p-muted: #6c5a4b;
+  --p-accent: #b54806; --p-accent-ink: #ffffff; --p-action: #b54806; --p-action-ink: #ffffff;
+  --p-inv-bg: #1f130b; --p-inv-surface: #2b1f17; --p-inv-ink: #f4ece2; --p-inv-muted: #9c9187;
+  --p-inv-accent: #b54806; --p-inv-accent-ink: #ffffff; --p-inv-action: #b54806; --p-inv-action-ink: #ffffff;
+  --font-display: "Onest", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, sans-serif;
+  --font-heavy: "Sofia Sans Extra Condensed", "Heavy Fallback", "Arial Narrow", sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<link rel="stylesheet" href="landing.css?v=12242250">
+<!-- the opening: the name fills the screen, then moves back into its place in the hero (intro.js); skipped under
+     reduced motion, on a page opened lower down, and never longer than 4.5 s even if the script fails -->
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash){document.documentElement.classList.add('intro-on');setTimeout(function(){document.documentElement.classList.remove('intro-on')},4500)}</script>
+</head>
+<body>
+<div class="intro" aria-hidden="true"><div class="intro__bg"></div><p class="intro__word">Aset <span>Pix</span></p></div>
+<!-- type: service (an AI-film course: people hire a teacher; online, or offline at the centre in Astana)
+     deal: hero split, nav nav-split (dealt nav-centre; the brief puts the name "Aset Pix" in the middle of the header),
+     close close-type, footer footer-dark, rhythm surface-pairs, buttons solid, mark: the client's own wordmark
+     palette: the client's own colours (start.mjs brand: cream ground, dark brown ink, the fox's orange), type onest
+     (the three dealt pairings have no Cyrillic; Onest does)
+     moments: word-highlight in #course
+     look: after a reference the client chose (a huge name over works laid like prints, square-marked section labels,
+     light and dark sections in turn, the tools set as huge stacked words); nothing of the reference is copied
+     The fox in the header is the drawn fox of the first landing, with one tail, as the client asked. The hero and
+     course pictures are the client's own (heder.jpeg, heder2.jpeg); the order fox is footer.png with its eyes cut
+     out so they can follow the pointer. -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">К содержимому</a>
+    <a class="nav__logo brand-word" href="#top" aria-label="Aset Pix, наверх">Aset&nbsp;<span>Pix</span></a>
+    <nav class="nav__links" aria-label="Разделы">
+      <div class="nav__item"><a class="nav__link" href="#course">Курс</a></div>
+      <div class="nav__item"><a class="nav__link" href="#tools">Инструменты</a></div>
+      <div class="nav__item"><a class="nav__link" href="#benefits">Работы</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#order">Оставить заявку</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Меню">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <!-- the brand's fox walks along the header (the first landing's fox, one tail); a click stops or starts it -->
+    <div class="fox-lane">
+      <button class="fox" type="button" data-pause aria-pressed="false" aria-label="Лиса Aset Pix: остановить прогулку">
+        <svg class="fox__svg" viewBox="0 0 150 100" aria-hidden="true">
+          <g class="fox__tail fox__tail--a">
+            <path d="M46 56 C34 48 24 34 26 18 C28 6 40 2 46 10 C50 16 46 26 46 36 C46 44 48 50 52 54 Z" fill="#f07a24"/>
+            <path d="M26 18 C28 6 40 2 46 10 C42 14 34 14 26 18 Z" fill="#fff8ee"/>
+          </g>
+          <g class="fox__leg fox__leg--bf"><rect x="47" y="66" width="9" height="22" rx="4.5" fill="#c45a17"/><rect x="47" y="80" width="9" height="8" rx="4" fill="#3b2314"/></g>
+          <g class="fox__leg fox__leg--ff"><rect x="83" y="66" width="9" height="22" rx="4.5" fill="#c45a17"/><rect x="83" y="80" width="9" height="8" rx="4" fill="#3b2314"/></g>
+          <g class="fox__body">
+            <ellipse cx="68" cy="62" rx="27" ry="17" fill="#f07a24"/>
+            <ellipse cx="74" cy="68" rx="16" ry="9" fill="#fff4e6"/>
+          </g>
+          <g class="fox__leg fox__leg--bn"><rect x="53" y="66" width="10" height="22" rx="5" fill="#f07a24"/><rect x="53" y="80" width="10" height="8" rx="4" fill="#4a2b18"/></g>
+          <g class="fox__leg fox__leg--fn"><rect x="89" y="66" width="10" height="22" rx="5" fill="#f07a24"/><rect x="89" y="80" width="10" height="8" rx="4" fill="#4a2b18"/></g>
+          <g class="fox__head">
+            <path d="M98 26 L100 4 L114 20 Z" fill="#d9661c"/>
+            <path d="M84 24 L88 2 L102 18 Z" fill="#f07a24"/>
+            <path d="M88 8 L90 20 L98 17 Z" fill="#3b2314" opacity=".75"/>
+            <circle cx="100" cy="38" r="21" fill="#f07a24"/>
+            <path d="M96 46 C106 38 120 38 130 44 C126 54 108 60 96 54 Z" fill="#fff4e6"/>
+            <circle cx="130" cy="44" r="3.6" fill="#2a170c"/>
+            <ellipse cx="108" cy="34" rx="4.2" ry="5" fill="#2a170c"/>
+            <circle cx="109.6" cy="32.4" r="1.4" fill="#fff"/>
+            <path d="M86 52 C94 60 108 62 116 56 L104 72 Z" fill="#2f7fd8"/>
+          </g>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- the hero: the studio's name set huge, the action left, two of the studio's pictures laid on the right like
+       prints on a table (the client asked for this look after a reference: tilted on purpose, waived) -->
+  <section class="hero sj-hero sj-glow" data-enter aria-labelledby="hero-h">
+    <i class="spark" aria-hidden="true" style="--x:2.5%;--y:30%;--s:20px"></i><i class="spark" aria-hidden="true" style="--x:97%;--y:16%;--s:18px"></i>
+    <!-- the film behind the prints: it falls out of this screen and slips behind the next block's picture (hero.js) -->
+    <canvas class="sj-film-shade" aria-hidden="true"></canvas><canvas class="sj-film" aria-hidden="true"></canvas>
+    <div class="wrap sj-hero__in">
+      <p class="sj-word" aria-hidden="true">Aset <span>Pix</span></p>
+      <div class="sj-hero__row">
+        <div class="hero-text sj-hero__text">
+          <p class="hero__kicker">Устали от работы, которая не приносит <span>ни&nbsp;денег, ни&nbsp;удовольствия?</span></p>
+          <h1 id="hero-h">Освойте профессию AI‑режиссёра</h1>
+          <p class="hero__fact">Первый ролик к 3-му уроку</p>
+          <a class="btn btn--primary" href="#order">Оставить заявку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <ul class="sj-chips" role="list">
+            <li>Онлайн или офлайн в Астане</li>
+            <li>Нейросети включены в стоимость</li>
+            <li>Сертификат об окончании</li>
+          </ul>
+        </div>
+        <div class="sj-pile">
+          <div class="sj-card sj-card--l"><img src="img/heder-480.jpg" srcset="img/heder-480.jpg 480w, img/heder-720.jpg 720w" sizes="(max-width: 639px) 30vw, 20vw" alt="Афиша Aset Pix «Из реальности в нейромир»: авторы студии, лисёнок и кадры из работ" width="480" height="854" fetchpriority="high" data-source="client" data-subject="the studio's own poster"></div>
+          <div class="sj-card sj-card--c"><img src="img/coopidon-720.jpg" srcset="img/coopidon-480.jpg 480w, img/coopidon-720.jpg 720w" sizes="(max-width: 639px) 44vw, 27vw" alt="Лисёнок-купидон Aset Pix с нимбом, крыльями и луком в закатных облаках" width="720" height="952" fetchpriority="high" data-source="client" data-subject="the studio's own picture of its fox as a cupid"></div>
+          <div class="sj-card sj-card--r"><img src="img/heder2-720.jpg" srcset="img/heder2-720.jpg 720w, img/heder2-1200.jpg 1200w" sizes="(max-width: 639px) 36vw, 24vw" alt="Лисёнок Aset Pix в худи студии за ноутбуком показывает большой палец" width="720" height="960" fetchpriority="high" data-source="client" data-subject="the studio's own picture of its fox at work"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sj-sunset" id="course" data-moment="word-highlight" aria-labelledby="course-h">
+    <i class="spark" aria-hidden="true" style="--x:96%;--y:10%;--s:16px"></i><i class="spark" aria-hidden="true" style="--x:3%;--y:94%;--s:12px"></i>
+    <div class="wrap">
+      <h2 class="sr-only" id="course-h">Курс AI-режиссёра</h2>
+      <div class="sj-label"><p><span class="sq" aria-hidden="true"></span>с преподавателем</p></div>
+      <div class="grid grid--top fill">
+        <div class="span-6 sj-course__text">
+          <!-- lights up word by word as it crosses the middle of the screen; on a desktop the pointer sings it too:
+               a word under the pointer and every word before it turn white (media.js) -->
+          <p class="mo-wh__text sj-statement">AI-режиссёр придумывает историю, пишет запросы для нейросетей и собирает кадры, голос и музыку в готовый <strong>ролик</strong>. На курсе этому учит преподаватель.</p>
+          <ul class="sj-rows" role="list">
+            <li><h3 class="sj-col__h">Онлайн или офлайн</h3><p>Онлайн из любого города или офлайн в нашем центре в Астане.</p></li>
+            <li><h3 class="sj-col__h">Нейросети включены</h3><p>Все платные нейросети для уроков уже включены в стоимость.</p></li>
+            <li><h3 class="sj-col__h">AI-кино с нуля</h3><p>Обучение AI-кино с преподавателем: от идеи до готового ролика.</p></li>
+          </ul>
+        </div>
+        <div class="frame frame--photo frame--fill sj-course__pic span-6 start-7">
+          <img class="frame__img" src="img/heder2-1200.jpg" srcset="img/heder2-720.jpg 720w, img/heder2-1200.jpg 1200w" sizes="(max-width: 639px) 92vw, 44vw" alt="Лисёнок Aset Pix в худи студии работает за ноутбуком в монтажной" width="1200" height="1600" loading="lazy" style="--ly-pos: 50% 40%" data-source="client" data-subject="the studio's own picture of its fox at work">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section sj-glow" id="tools" aria-labelledby="tools-h">
+    <i class="spark" aria-hidden="true" style="--x:12%;--y:28%;--s:26px"></i><i class="spark" aria-hidden="true" style="--x:85%;--y:20%;--s:18px"></i><i class="spark" aria-hidden="true" style="--x:80%;--y:72%;--s:30px"></i><i class="spark" aria-hidden="true" style="--x:18%;--y:80%;--s:14px"></i>
+    <div class="wrap">
+      <div class="sj-label"><p><span class="sq" aria-hidden="true"></span>чему вы научитесь</p></div>
+      <h2 class="sr-only" id="tools-h">Топовые инструменты курса</h2>
+      <!-- the course's tools, centred; each name grows a little as it passes the middle of the screen (media.js) -->
+      <ul class="sj-list" role="list">
+        <li>Google Flow</li>
+        <li>Kling</li>
+        <li>Seedance</li>
+        <li>Higgsfield</li>
+        <li>ElevenLabs</li>
+        <li>Suno</li>
+        <li>DaVinci Resolve</li>
+        <li>CapCut</li>
+      </ul>
+      <p class="sj-list__more">и другие</p>
+    </div>
+  </section>
+
+  <section class="section ground-inverse sj-dark sj-get" id="benefits" aria-labelledby="benefits-h">
+    <i class="spark" aria-hidden="true" style="--x:97%;--y:8%;--s:14px"></i><i class="spark" aria-hidden="true" style="--x:2%;--y:90%;--s:12px"></i>
+    <div class="wrap">
+      <div class="sj-label"><p><span class="sq" aria-hidden="true"></span>что вы получите</p></div>
+      <h2 class="sr-only" id="benefits-h">Что вы получите на курсе</h2>
+      <!-- three steps and one window: on a computer the block stands still while the page scrolls, the current step
+           lights up and the window beside it changes (steps.js); on a phone each step has its picture under it -->
+      <ol class="get" role="list">
+        <li class="get__step is-on">
+          <div class="get__text">
+            <span class="get__n">01</span><h3><button type="button" class="get__go">Первый ролик к 3-му уроку</button></h3>
+            <p>Результат вы увидите сразу, а не через месяц: уже на третьем уроке у вас будет свой короткий ролик, собранный в нейросетях.</p>
+          </div>
+          <div class="get__pic get__pic--clips">
+            <ul class="clips" role="list">
+              <li class="clip"><a class="clip__a" href="https://www.instagram.com/reel/DgmpRDjM0N3/" target="_blank" rel="noopener" aria-label="Ролик студии: мальчик у чёрно-белого телевизора и голос, который стал реальностью, в Instagram">
+                <video class="clip__v" muted loop playsinline preload="none" poster="video/reel-1.jpg" data-src="video/reel-1.mp4" width="432" height="768" aria-hidden="true" tabindex="-1" data-source="client" data-subject="a short silent loop cut from the client's own reel"></video>
+                <span class="clip__plate" aria-hidden="true"><span class="clip__who">Работа студии</span><span class="clip__desc">Когда-то он был мальчиком у чёрно-белого телевизора и не знал, что услышанный голос однажды станет реальностью.</span></span>
+              </a></li>
+              <li class="clip is-open"><a class="clip__a" href="https://www.instagram.com/reel/DhGfNDdIDUS/" target="_blank" rel="noopener" aria-label="Ролик ученицы центра Aset Pix Екатерины: огненный лис защищает спящего мальчика, в Instagram">
+                <video class="clip__v" muted loop playsinline preload="none" poster="video/reel-2.jpg" data-src="video/reel-2.mp4" width="432" height="768" aria-hidden="true" tabindex="-1" data-source="client" data-subject="a short silent loop cut from the client's own reel"></video>
+                <span class="clip__plate" aria-hidden="true"><span class="clip__who">Работа ученицы</span><span class="clip__desc">Это видео сняла ученица Центра искусственного интеллекта AsetPix Екатерина!</span></span>
+              </a></li>
+              <li class="clip"><a class="clip__a" href="https://www.instagram.com/reel/Df-uBEDoFH1/" target="_blank" rel="noopener" aria-label="Ролик студии: рисованная драка двух мальчишек на старой улице, в Instagram">
+                <video class="clip__v" muted loop playsinline preload="none" poster="video/reel-3.jpg" data-src="video/reel-3.mp4" width="432" height="768" aria-hidden="true" tabindex="-1" data-source="client" data-subject="a short silent loop cut from the client's own reel"></video>
+                <span class="clip__plate" aria-hidden="true"><span class="clip__who">Работа студии</span><span class="clip__desc">Рисованная драка двух мальчишек на старой улице: мультфильм, собранный в нейросетях.</span></span>
+              </a></li>
+              <li class="clip"><a class="clip__a" href="https://www.instagram.com/reel/DfkZBKpsfDW/" target="_blank" rel="noopener" aria-label="Одна из последних работ студии: всадник с огненным мечом скачет по степи, в Instagram">
+                <video class="clip__v" muted loop playsinline preload="none" poster="video/reel-4.jpg" data-src="video/reel-4.mp4" width="432" height="768" aria-hidden="true" tabindex="-1" data-source="client" data-subject="a short silent loop cut from the client's own reel"></video>
+                <span class="clip__plate" aria-hidden="true"><span class="clip__who">Работа студии</span><span class="clip__desc">Одна из наших последних работ!</span></span>
+              </a></li>
+            </ul>
+          </div>
+        </li>
+        <li class="get__step">
+          <div class="get__text">
+            <span class="get__n">02</span><h3><button type="button" class="get__go">Топовые инструменты</button></h3>
+            <p>Каждая нейросеть отвечает за свою часть фильма: кадры, голос, музыку и монтаж. Все платные нейросети для уроков уже включены в стоимость.</p>
+          </div>
+          <div class="get__pic"><div class="ben-pic ben-pic--tl" aria-hidden="true"><ul class="tl" role="list"><li class="tl__row tl__row--v"><span class="tl__name">Кадры</span><span class="tl__clips"><span>Google Flow</span><span>Kling</span><span>Seedance</span><span>Higgsfield</span></span></li><li class="tl__row tl__row--a"><span class="tl__name">Голос</span><span class="tl__clips"><span>ElevenLabs</span></span></li><li class="tl__row tl__row--m"><span class="tl__name">Музыка</span><span class="tl__clips"><span>Suno</span></span></li><li class="tl__row tl__row--e"><span class="tl__name">Монтаж</span><span class="tl__clips"><span>DaVinci Resolve</span><span>CapCut</span></span></li></ul><i class="tl__head"></i></div></div>
+        </li>
+        <li class="get__step">
+          <div class="get__text">
+            <span class="get__n">03</span><h3><button type="button" class="get__go">Сертификат об окончании курса</button></h3>
+            <p>Он подтверждает, что вы освоили создание кино с помощью ИИ: от идеи и сценария до готового фильма.</p>
+          </div>
+          <div class="get__pic get__pic--cert"><img src="img/cert-sample-800.webp" srcset="img/cert-sample-800.webp 800w, img/cert-sample.webp 1600w" sizes="(max-width: 639px) 86vw, 46vw" alt="Образец сертификата Aset Pix об окончании курса «AI Filmmaker», с надписью «Образец»" width="800" height="565" loading="lazy" decoding="async"></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section sj-peach" id="order" aria-labelledby="order-h">
+    <i class="spark" aria-hidden="true" style="--x:3%;--y:94%;--s:18px"></i><i class="spark" aria-hidden="true" style="--x:90%;--y:30%;--s:26px"></i><i class="spark" aria-hidden="true" style="--x:95%;--y:24%;--s:14px"></i>
+    <div class="wrap">
+      <div class="sj-label"><p><span class="sq" aria-hidden="true"></span>оставьте заявку</p></div>
+      <div class="grid grid--top sj-order__head">
+        <h2 class="sj-big span-6" id="order-h">Заявка на курс <span class="sj-accent">AI‑режиссёра</span></h2>
+        <p class="span-6 start-7">Оставьте имя, номер и город: расскажем о программе, расписании и стоимости. После отправки откроется WhatsApp Aset Pix с вашей заявкой.</p>
+      </div>
+      <!-- the panel with the fox and the form card, side by side and the same height -->
+      <div class="grid sj-order__row">
+        <svg class="deco deco--clap" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dclap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b3326"/><stop offset="1" stop-color="#1f130b"/></linearGradient></defs><rect x="6" y="24" width="52" height="34" rx="7" fill="url(#dclap)"/><path d="M7.5 15.5 52 7.6a3 3 0 0 1 3.5 2.4l1 5.6L9 24z" fill="#2a1a12"/><path d="m15 13.9 8.5 8.4M27 11.8l8.5 8.4M39 9.7l8.5 8.4" stroke="#f4ece2" stroke-width="4" stroke-linecap="round"/><path d="M28 34v14l12-7z" fill="#f39a5c"/></svg>
+        <svg class="deco deco--film" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="dfilm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd2ad"/><stop offset="1" stop-color="#f08a4b"/></linearGradient></defs><rect x="6" y="10" width="52" height="44" rx="10" fill="url(#dfilm)"/><path d="M14 16h4M14 48h4M46 16h4M46 48h4M30 16h4M30 48h4" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M27 24v16l13-8z" fill="#fff"/></svg>
+        <div class="frame sj-order__pic sj-peek span-6">
+          <i class="spark" aria-hidden="true" style="--x:9%;--y:58%;--s:18px"></i><i class="spark" aria-hidden="true" style="--x:82%;--y:44%;--s:22px"></i><i class="spark" aria-hidden="true" style="--x:16%;--y:86%;--s:12px"></i><i class="spark" aria-hidden="true" style="--x:90%;--y:80%;--s:14px"></i>
+          <div class="peek-fox" data-eyes>
+            <img class="peek-fox__img" src="img/order-fox.webp" srcset="img/order-fox-380.webp 380w, img/order-fox.webp 760w" sizes="(max-width: 639px) 80vw, 520px" alt="Лисёнок Aset Pix держится лапами за край окна и следит глазами за курсором" width="760" height="741" loading="lazy" data-source="client" data-subject="the studio's fox">
+            <span class="peek-eye peek-eye--l" aria-hidden="true"><img src="img/order-fox-iris-l.webp" alt="" width="68" height="68" loading="lazy"></span>
+            <span class="peek-eye peek-eye--r" aria-hidden="true"><img src="img/order-fox-iris-r.webp" alt="" width="70" height="70" loading="lazy"></span>
+          </div>
+        </div>
+        <div class="order-card card span-6 start-7">
+          <!-- the send: the brief asks for a thank-you and, after 5 seconds, the studio's WhatsApp with the request
+               typed in (order.js). The studio's number is the one the main site already uses (scripts/config.js). -->
+          <form class="form" id="order-form" action="https://wa.me/77081741528" method="get" data-wa="77081741528" data-fix="Заполните поля: {n}." novalidate>
+            <div class="field field--full"><label for="f-name">Имя</label>
+              <span class="ctl"><svg class="ctl__i" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.5" r="3.3"/><path d="M3.8 16.8c1.1-3 3.4-4.6 6.2-4.6s5.1 1.6 6.2 4.6"/></svg><input placeholder="Как вас зовут?" id="f-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="f-name-err"></span>
+              <p class="field__error" id="f-name-err" hidden>Напишите, как к вам обращаться.</p></div>
+            <div class="field field--full"><label for="f-phone">Номер телефона, лучше WhatsApp</label>
+              <span class="ctl"><svg class="ctl__i" viewBox="0 0 20 20" aria-hidden="true"><path d="M5.2 2.8 7.6 3.4l1 3.3-1.6 1.4a10 10 0 0 0 4.9 4.9l1.4-1.6 3.3 1 .6 2.4a2 2 0 0 1-2 2.3A13.6 13.6 0 0 1 2.9 4.8a2 2 0 0 1 2.3-2Z"/></svg><input placeholder="+7 (___) ___-__-__" id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="[+]?[0-9 ()\-]{10,18}" aria-describedby="f-phone-err"></span>
+              <p class="field__error" id="f-phone-err" hidden>Напишите номер с кодом страны, от 10 до 12 цифр.</p></div>
+            <div class="field field--full"><label for="f-city">Город проживания</label>
+              <span class="ctl"><svg class="ctl__i" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 17.5s5.6-5 5.6-9.4a5.6 5.6 0 1 0-11.2 0c0 4.4 5.6 9.4 5.6 9.4Z"/><circle cx="10" cy="8.2" r="2"/></svg><input placeholder="Ваш город, например Астана" id="f-city" name="city" type="text" autocomplete="address-level2" required minlength="2" aria-describedby="f-city-err"></span>
+              <p class="field__error" id="f-city-err" hidden>Напишите город, в котором вы живёте.</p></div>
+            <div class="field field--full field--agree"><label class="agree" for="f-agree"><input id="f-agree" name="agree" type="checkbox" value="yes" required aria-describedby="f-agree-err"><span>Даю согласие на обработку персональных данных по <a href="privacy.html">политике конфиденциальности</a></span></label>
+              <p class="field__error" id="f-agree-err" hidden>Отметьте согласие, чтобы отправить заявку.</p></div>
+            <div class="btn-row"><button class="btn btn--primary sj-send" type="submit"><svg class="sj-send__i" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.5a7.5 7.5 0 0 0-6.5 11.2L2.5 17.5l3.9-1A7.5 7.5 0 1 0 10 2.5Z"/></svg>Отправить заявку<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></button></div>
+            <p class="order-note">Нажимая кнопку, Вы принимаете <a href="privacy.html">политику конфиденциальности</a>.</p>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+          <div class="order-done" id="order-done" hidden tabindex="-1">
+            <h3>Спасибо, <span data-done-name></span>, заявка принята.</h3>
+            <p>Через <span data-done-count>5</span>&nbsp;с откроется WhatsApp Aset Pix с текстом вашей заявки: останется нажать «Отправить».</p>
+            <a class="link" data-done-link href="https://wa.me/77081741528">Открыть WhatsApp сейчас</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer sj-foot ground-inverse" id="contact">
+  <div class="wrap">
+    <div class="sj-foot__row">
+      <div class="sj-foot__brand">
+        <a class="nav__logo brand-word" href="#top" aria-label="Aset Pix, наверх">Aset&nbsp;<span>Pix</span></a>
+        <p>Обучение AI-кино с преподавателем: онлайн или в центре в Астане.</p>
+      </div>
+      <nav class="sj-foot__nav" aria-label="Разделы внизу страницы">
+        <a href="#course">Курс</a><a href="#tools">Инструменты</a><a href="#benefits">Работы</a><a href="#order">Заявка</a><a href="https://www.instagram.com/asetpix/" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <p class="sj-foot__word" aria-hidden="true">Aset <span>Pix</span></p>
+    <div class="footer__legal">
+      <span>&copy; 2026 Aset Pix &nbsp; <a href="privacy.html">Политика конфиденциальности</a> &nbsp; <button class="foot-btn" type="button" id="privacy-settings">Настройки конфиденциальности</button></span>
+      <span>Названия программ принадлежат их владельцам.</span>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="order.js?v=12242700"></script>
+<script type="module" src="fox.js?v=12241730"></script>
+<script type="module" src="media.js?v=12241730"></script>
+<script type="module" src="steps.js?v=12241730"></script>
+<script type="module" src="hero.js?v=12262005"></script>
+<script type="module" src="intro.js?v=12242200"></script>
+<!-- the choice about Meta Pixel: nothing of Meta loads before "Разрешить" (track.js); the footer's button reopens it -->
+<div class="pp-bar" id="pp-bar" role="region" aria-label="Выбор о рекламных данных" hidden>
+  <p>Можно включить Meta Pixel? Он показывает нам, какая реклама привела вас на сайт. Без разрешения он не загружается. Подробнее в <a href="privacy.html">политике конфиденциальности</a>.</p>
+  <div class="pp-bar__btns"><button class="btn pp-no" type="button" data-pp="no">Отклонить</button><button class="btn btn--primary" type="button" data-pp="yes">Разрешить</button></div>
+</div>
+</body>
+</html>
